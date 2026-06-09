@@ -1,0 +1,61 @@
+@use 'variables' as *;
+
+.footer {
+  background: linear-gradient(180deg, $bg-secondary, $bg-primary);
+  border-top: 2px solid rgba(168, 85, 247, 0.3);
+  padding: 60px 10%;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, 
+      transparent, 
+      $purple, 
+      transparent);
+    box-shadow: 0 0 20px $shadow-purple;
+  }
+
+  &__content {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+      color: $text-secondary;
+      margin: 0;
+      line-height: 1.8;
+
+      background: linear-gradient(135deg, $purple-light, $blue-light);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+
+      transition: $transition-normal;
+
+      &:hover {
+        text-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+        -webkit-text-fill-color: rgba(168, 85, 247, 0.8);
+        text-shadow: 0 0 20px $shadow-purple;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding: 40px 5%;
+
+    &__content h2 {
+      font-size: 1rem;
+    }
+  }
+}
