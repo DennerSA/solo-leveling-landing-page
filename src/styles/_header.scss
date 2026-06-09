@@ -18,15 +18,16 @@
 
   img {
     height: 60px;
-    transition: $transition-normal;
+    transition: 0.3s ease;
     filter: drop-shadow(0 0 10px rgba(168, 85, 247, 0.3)) brightness(1.2) contrast(1.1);
     mix-blend-mode: lighten;
-
-    &:hover {
-      transform: scale(1.05);
-      filter: drop-shadow(0 0 15px rgba(168, 85, 247, 0.6)) brightness(1.2) contrast(1.1);
-    }
   }
+
+  img:hover {
+    transform: scale(1.05);
+    filter: drop-shadow(0 0 15px rgba(168, 85, 247, 0.6)) brightness(1.2) contrast(1.1);
+  }
+
 
   nav {
     display: flex;

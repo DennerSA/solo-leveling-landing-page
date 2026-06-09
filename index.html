@@ -32,19 +32,70 @@
     <section id="sobre">
       <h2>Sobre</h2>
       <p>
-        Solo Leveling é um manhwa coreano que conta a história de Sung Jin-Woo,
-        um caçador de nível 9 que se vê em uma situação extremamente perigosa
-        após ser transportado para um mundo paralelo onde ele é o único
-        sobrevivente.
+        Neste anime, o protagonista emerge das sombras como um símbolo de
+        dualidade e redenção. Seu traje escuro e olhar intenso revelam um
+        passado marcado por segredos e batalhas internas. As formas sombrias que
+        o cercam não são apenas efeitos visuais — representam as emoções que ele
+        tenta dominar enquanto busca compreender o próprio destino. A estética
+        mistura o real e o sobrenatural, criando uma atmosfera de mistério e
+        melancolia que prende o espectador desde o primeiro episódio.
       </p>
+
     </section>
 
     <section id="personagens">
       <h2>Personagens</h2>
-      <ul>
-        <li>Sung Jin-Woo</li>
-        <li>igris</li>
-        <li>Beru</li>
+      <ul class="personagens__grid">
+        <li class="personagem-card">
+          <div class="personagem-carousel" data-character="sung-jinwoo">
+            <div class="carousel-container">
+              <img src="./src/images/sung_jinwoo_1.webp" alt="Sung Jin-Woo">
+              <img src="./src/images/sung_jinwoo_2.webp" alt="Sung Jin-Woo">
+            </div>
+            <button class="carousel-prev" aria-label="Imagem anterior">❮</button>
+            <button class="carousel-next" aria-label="Próxima imagem">❯</button>
+            <div class="carousel-dots">
+              <span class="dot active" data-index="0"></span>
+              <span class="dot" data-index="1"></span>
+            </div>
+          </div>
+          <h3>Sung Jin-Woo</h3>
+          <p>O protagonista que despertou poderes extraordinários após um mistério na dungeon. Determinado a se tornar o mais forte.</p>
+        </li>
+
+        <li class="personagem-card">
+          <div class="personagem-carousel" data-character="igris">
+            <div class="carousel-container">
+              <img src="./src/images/igris_1.webp" alt="Igris">
+              <img src="./src/images/igris_2.webp" alt="Igris">
+            </div>
+            <button class="carousel-prev" aria-label="Imagem anterior">❮</button>
+            <button class="carousel-next" aria-label="Próxima imagem">❯</button>
+            <div class="carousel-dots">
+              <span class="dot active" data-index="0"></span>
+              <span class="dot" data-index="1"></span>
+            </div>
+          </div>
+          <h3>Igris</h3>
+          <p>Uma criatura sombria de grande poder. Aliada leal de Jin-Woo, oferecendo força e proteção nas batalhas mais intensas.</p>
+        </li>
+
+        <li class="personagem-card">
+          <div class="personagem-carousel" data-character="beru">
+            <div class="carousel-container">
+              <img src="./src/images/beru_1.webp" alt="Beru">
+              <img src="./src/images/beru_2.webp" alt="Beru">
+            </div>
+            <button class="carousel-prev" aria-label="Imagem anterior">❮</button>
+            <button class="carousel-next" aria-label="Próxima imagem">❯</button>
+            <div class="carousel-dots">
+              <span class="dot active" data-index="0"></span>
+              <span class="dot" data-index="1"></span>
+            </div>
+          </div>
+          <h3>Beru</h3>
+          <p>Um inseto evoluído de grande inteligência. Devotado a Jin-Woo, demonstra lealdade absoluta em todas as situações.</p>
+        </li>
       </ul>
     </section>
 
@@ -54,5 +105,7 @@
         src="https://www.youtube.com/embed/MWrsQmBIkhM"
         frameborder="0" allowfullscreen></iframe>
     </section>
+
+    <script src="./src/scripts/main.js"></script>
   </body>
 </html>

@@ -41,12 +41,60 @@ document.addEventListener('DOMContentLoaded', () => {
   for (let i = 0; i < questions.length; i++) {
     questions[i].addEventListener('click', abrirOuFecharResposta);
   }
+
+  // Carrossel de Personagens
+  iniciarCarrossel();
 });
 
 function abrirOuFecharResposta(elemento) {
   const classe = 'faq__questions__item--is-open';
   const elementoPai = elemento.currentTarget.parentNode;
   elementoPai.classList.toggle(classe);
+}
+
+function iniciarCarrossel() {
+  const carrosselContainers = document.querySelectorAll('.personagem-carousel');
+
+  carrosselContainers.forEach((container) => {
+    const carouselDiv = container.querySelector('.carousel-container');
+    const prevBtn = container.querySelector('.carousel-prev');
+    const nextBtn = container.querySelector('.carousel-next');
+    const dots = container.querySelectorAll('.carousel-dots .dot');
+
+    let currentIndex = 0;
+    const totalImages = carouselDiv.querySelectorAll('img').length;
+
+    function atualizarCarrossel() {
+      const offset = -currentIndex * 100;
+      carouselDiv.style.transform = `translateX(${offset}%)`;
+
+      // Atualizar dots
+      dots.forEach((dot, index) => {
+        dot.classList.toggle('active', index === currentIndex);
+      });
+    }
+
+    function proximaImagem() {
+      currentIndex = (currentIndex + 1) % totalImages;
+      atualizarCarrossel();
+    }
+
+    function imagemAnterior() {
+      currentIndex = (currentIndex - 1 + totalImages) % totalImages;
+      atualizarCarrossel();
+    }
+
+    prevBtn.addEventListener('click', imagemAnterior);
+    nextBtn.addEventListener('click', proximaImagem);
+
+    // Clique nos dots
+    dots.forEach((dot) => {
+      dot.addEventListener('click', () => {
+        currentIndex = parseInt(dot.dataset.index);
+        atualizarCarrossel();
+      });
+    });
+  });
 }
 
 function removeBotaoAtivo() {
