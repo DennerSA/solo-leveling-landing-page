@@ -1,67 +1,102 @@
-@use 'variaveis';
+@use 'variables' as *;
 
 .header {
-  position: sticky;
-  top: 0;
-  left: 0;
-  background-color: variaveis.$corDeFundo;
-  transition: background-color 0.5s ease;
-  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 
-  &--is-hidden {
-    background-color: transparent;
-    transition: background-color 0.5s ease;
+  padding: 24px 48px;
 
-    .header {
+  position: fixed;
+  width: 100%;
 
-      &__logo,
-      &__links__item:first-child {
-        opacity: 0;
-        visibility: hidden;
-        transition: opacity 0.5s ease;
+  z-index: 10;
+
+  background: rgba(10, 10, 15, 0.8);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(168, 85, 247, 0.2);
+
+  img {
+    height: 60px;
+    transition: $transition-normal;
+    filter: drop-shadow(0 0 10px rgba(168, 85, 247, 0.3));
+
+    &:hover {
+      transform: scale(1.05);
+      filter: drop-shadow(0 0 15px rgba(168, 85, 247, 0.6));
+    }
+  }
+
+  nav {
+    display: flex;
+    gap: 32px;
+    flex: 1;
+    justify-content: center;
+
+    a {
+      color: $text;
+      text-decoration: none;
+      position: relative;
+      transition: $transition-normal;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+
+      &::after {
+        content: '';
+        position: absolute;
+        bottom: -8px;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: linear-gradient(90deg, $purple, $purple-light);
+        transition: $transition-normal;
+        box-shadow: 0 0 10px $shadow-purple;
+      }
+
+      &:hover {
+        color: $purple-light;
+
+        &::after {
+          width: 100%;
+        }
       }
     }
   }
 
-  &__container {
-    padding: 8px 36px;
-    display: flex;
-    justify-content: space-between;
+  button {
+    background: linear-gradient(135deg, $purple, $blue);
+    color: white;
+    border: 1px solid $purple-light;
+    padding: 12px 24px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: $transition-normal;
+    font-weight: 600;
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.3);
 
-    @media (max-width: 768px) {
-      padding: 0px 12px 0px 20px;
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 30px rgba(168, 85, 247, 0.6);
+      background: linear-gradient(135deg, $purple-light, $blue-light);
+    }
+
+    &:active {
+      transform: translateY(0);
     }
   }
 
-  &__logo {
-    max-width: 80px;
-    width: 100%;
-    margin: 5px;
-    transition: opacity 0.5s ease;
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px 24px;
 
-    @media (max-width: 768px) {
-      max-width: 64px;
+    nav {
+      gap: 16px;
+      width: 100%;
     }
-  }
 
-  &__links {
-    display: flex;
-
-    &__item {
-      margin: 5px;
-      transition: opacity 0.5s ease;
-    }
-  }
-
-  .button {
-    height: 50px;
-
-    @media (max-width: 768px) {
-      font-size: 13px;
-      padding: 8px 11px;
-      height: 40px;
-      letter-spacing: 0;
-
+    button {
+      width: 100%;
     }
   }
 }

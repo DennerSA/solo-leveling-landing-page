@@ -1,362 +1,58 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Clone Disney+</title>
-    <link rel="stylesheet" href="dist/css/main.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./dist/css/main.css">
+    <title>Solo Leveling</title>
   </head>
   <body>
+    <header class="header">
+      <img src="./src/images/junwoo_topo.webp" alt="Solo Leveling">
 
-    <header class="header header--is--hidden">
-      <div class="header__container">
-        <h1>
-          <img class="header__logo" src="dist/images/disneyplus.svg"
-            alt="Disney+">
-        </h1>
-        <ul class="header__links">
-          <li class="header__links__item ">
-            <a href="#" class="button button--secondary">Assine agora</a>
-          </li>
-          <li class="header__links__item">
-            <a href="#" class="button button--dark">Entrar</a>
-          </li>
-        </ul>
-      </div>
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#personagens">Personagens</a>
+        <a href="#trailer">Trailer</a>
+      </nav>
+
     </header>
 
     <section class="hero">
       <div class="hero__content">
-        <div class="hero__content__branding">
-          <img src="dist/images/disneyplus.svg" alt="Disney+">
-        </div>
-        <h3 class="title--small">
-          As melhores histórias todas em um só lugar.
-        </h3>
+        <h1>SOLO LEVELING</h1>
         <p>
-          <a href="#" class="link-text">Assinar o Disney+</a>
-          <br>
-          <span class="text">
-            R$ 27,90/mês ou R$ 279,90/ano à vista*.
-          </span>
+          A jornada do caçador mais fraco ao Monarca das Sombras
         </p>
-        <ul class="hero__content__combos">
-          <li class="hero__content__combos__combo">
-            <img src="src/images/logos/disney_star_plus.png"
-              alt="Dysney+ - Star+ - Combo+" />
-            <button class="button">Assine Agora</button>
-            <span class="text">45,90/mês</span>
-          </li>
-          <li class="hero__content__combos__combo">
-            <img src="src/images/logos/disney_star_plus_starzplay.png"
-              alt="Dysney+ - Star+ - Combo+" />
-            <button class="button">Assine Agora</button>
-            <span class="text">45,90/mês</span>
-          </li>
-        </ul>
-        <p class="text--small">*O preço pode variar caso a assinatura seja feita
-          através de outras plataformas.</p>
+        <button>Assistir Agora</button>
+        <button>Ver Trailer</button>
       </div>
     </section>
 
-    <section class="shows">
-      <nav class="shows__tabs">
-        <button data-tab-button="em_breve"
-          class="shows__tabs__button shows__tabs__button--is-active">
-          Em breve
-        </button>
-        <button data-tab-button="mais_populares" class="shows__tabs__button">
-          Mais populares
-        </button>
-        <button data-tab-button="mais_no_star" class="shows__tabs__button">
-          Mais no Star+
-        </button>
+    <section id="sobre">
+      <h2>Sobre</h2>
+      <p>
+        Solo Leveling é um manhwa coreano que conta a história de Sung Jin-Woo,
+        um caçador de nível 9 que se vê em uma situação extremamente perigosa
+        após ser transportado para um mundo paralelo onde ele é o único
+        sobrevivente.
+      </p>
+    </section>
 
-      </nav>
-      <ul data-tab-id="em_breve" class="shows__list shows__list--is-active">
-        <li class="shows__list__item">
-          <img src="./dist/images/em_breve/spidey.jpg" alt="Spydey">
-        </li>
-        <li class="shows__list__item">
-          <img src="./dist/images/em_breve/desencantada.jpg" alt="Desencantada">
-        </li>
-        <li class="shows__list__item">
-          <img src="./dist/images/em_breve/lobisomem.jpg" alt="Lobisomem">
-        </li>
-        <li class="shows__list__item">
-          <img src="./dist/images/em_breve/sem_limites.jpg" alt="Sem Limites">
-        </li>
-        <li class="shows__list__item">
-          <img src="./dist/images/em_breve/the_santa_clauses.jpg"
-            alt="The Santa Clauses">
-        </li>
-        <li class="shows__list__item">
-          <img src="./dist/images/em_breve/willow.jpg" alt="Willow">
-        </li>
-      </ul>
-
-      <ul data-tab-id="mais_populares" class="shows__list shows__list">
-        <li class="shows__list__item">
-          <img src="./dist/images/mais_populares/cavaleira_da_lua.jpg"
-            alt="Cavaleira da Lua">
-        </li>
-        <li class="shows__list__item">
-          <img src="./dist/images/mais_populares/bluey.jpg" alt="Bluey">
-        </li>
-        <li class="shows__list__item">
-          <img src="./dist/images/mais_populares/o_incrivel_dr_pol.jpg"
-            alt="O Incrivel Dr. Pol">
-        </li>
-        <li class="shows__list__item">
-          <img src="./dist/images/mais_populares/obi_wan.jpg" alt="Obi-Wan">
-        </li>
-        <li class="shows__list__item">
-          <img src="./dist/images/mais_populares/red.jpg" alt="Red">
-        </li>
-        <li class="shows__list__item">
-          <img src="./dist/images/mais_populares/tudo_igual_sqn.jpg"
-            alt="Tudo Igual SQN">
-        </li>
-      </ul>
-
-      <ul data-tab-id="mais_no_star" class="shows__list shows__list">
-        <li class="shows__list__item">
-          <img src="./dist/images/mais_no_star_plus/libertadores.jpg"
-            alt="Spydey">
-        </li>
-        <li class="shows__list__item">
-          <img src="./dist/images/mais_no_star_plus/nba.jpg" alt="NBA">
-        </li>
-        <li class="shows__list__item">
-          <img src="./dist/images/mais_no_star_plus/premier_league.jpg"
-            alt="Premier League">
-        </li>
-        <li class="shows__list__item">
-          <img src="./dist/images/mais_no_star_plus/belair.jpg" alt="Belair">
-        </li>
-        <li class="shows__list__item">
-          <img src="./dist/images/mais_no_star_plus/the_kardashians.jpg"
-            alt="The Kardashians">
-        </li>
-        <li class="shows__list__item">
-          <img src="./dist/images/mais_no_star_plus/os_simpson.jpg"
-            alt="Os Simpson">
-        </li>
+    <section id="personagens">
+      <h2>Personagens</h2>
+      <ul>
+        <li>Sung Jin-Woo</li>
+        <li>igris</li>
+        <li>Beru</li>
       </ul>
     </section>
 
-    <section class="plans">
-      <h2 class="title--big">Escolha seu plano</h2>
-      <ul class="plans__list">
-        <li class="plans__list__item">
-          <img src="./dist/images/logos/disneyplus_underline.png" alt="Dysney+">
-          <strong class="title--small">R$ 27,90/mês*</strong>
-          <p class="text--big">No Disney+ você encontra as últimas estreias do
-            cinema, originais e clássicos inesquecíveis.</p>
-          <button class="button">Assine agora</button>
-        </li>
-        <li class="plans__list__item">
-          <img src="./dist/images/logos/disney_star_plus_sm.png"
-            alt="Dysney+ e Star+">
-          <strong class="title--small">R$ 45,90/mês*</strong>
-          <p class="text--big">Assine Disney+ e Star+ juntos.Economize e
-            aproveite
-            agora os dois serviços por um preço único.</p>
-          <button class="button">Assine agora</button>
-        </li>
-        <li class="plans__list__item">
-          <img
-            src="./dist/images/logos/disney_star_plus_starzplay_underline.png"
-            alt="Dysney+ - Star+ - Starzplay">
-          <strong class="title--small">R$ 55,90/mês*</strong>
-          <p class="text--big">Disney+, Star+ e Starzplay em um plano especial.
-            Assine agora os três serviços juntos.</p>
-          <button class="button">Assine agora</button>
-        </li>
-
-      </ul>
-      <p class="text--small">*O valor pode variar caso a assinatura seja feita
-        em outras plataformas.</p>
+    <section id="trailer">
+      <h2>Trailer</h2>
+      <iframe width="560" height="315"
+        src="https://www.youtube.com/embed/MWrsQmBIkhM"
+        frameborder="0" allowfullscreen></iframe>
     </section>
-
-    <section class="image-text-section">
-      <img src="./dist/images/tv_pc_tablet_celular.png"
-        alt="Imagem com TV, Computador, Tablet e Celular">
-      <div class="image-text-section__text__container">
-        <h2 class="title">Assista onde quiser</h2>
-        <p class="text--big">
-          Aproveite seus filmes e séries favoritos em diversos dispositivos
-          compatíveis.
-        </p>
-      </div>
-    </section>
-
-    <section class="image-text-section image-text-section--image-full-width">
-      <picture>
-        <source srcset="./dist/images/fundo_rei_leao_celular.png"
-          media="(max-width: 768px)">
-        <img src="./dist/images/fundo_rei_leao.png"
-          alt="Imagem com TV, Computador, Tablet e Celular">
-      </picture>
-      <div
-        class="image-text-section__text_container image-text-section--image-full-width__text_container">
-        <h2 class="title">Baixar filmes e séries</h2>
-        <p class="text--big">
-          Baixe seus conteúdos favoritos para assistir quando e onde
-          quiser, mesmo sem conexão com a internet.
-        </p>
-      </div>
-    </section>
-
-    <section class="available-devices">
-      <h2 class="title">Disponível no seus dispositivos favoritos</h2>
-      <ul class="available-devices__list">
-        <li class="available-devices__list__item">
-          <img src="./dist/images/dispositivos/computador.png" alt="Computador">
-          <h4 class="title--small">Computador</h4>
-          <ul class="text">
-            <li>Chrome OS</li>
-            <li>MacOS</li>
-            <li>PC Windowe</li>
-          </ul>
-        </li>
-
-        <li class="available-devices__list__item">
-          <img src="./dist/images/dispositivos/tv.png" alt="TV">
-          <h4 class="title--small">TV</h4>
-          <ul class="text">
-            <li>Amazon Fire TV</li>
-            <li>Android TV</li>
-            <li>Apple TV</li>
-            <li>Chromecast</li>
-            <li>TVs LG</li>
-            <li>Roku</li>
-            <li>Samsung</li>
-          </ul>
-        </li>
-
-        <li class="available-devices__list__item">
-          <img src="./dist/images/dispositivos/videogames.png" alt="Videogames">
-          <h4 class="title--small">Videogames</h4>
-          <ul class="text">
-            <li>PlayStation 4</li>
-            <li>PlayStation 5</li>
-            <li>Xbox One</li>
-            <li>Xbox Series X</li>
-            <li>Xbox Series S</li>
-          </ul>
-        </li>
-
-        <li class="available-devices__list__item">
-          <img src="./dist/images/dispositivos/celular.png"
-            alt="Celular e Tablet">
-          <h4 class="title--small">Celular e tablets</h4>
-          <ul class="text">
-            <li>Tablets Amazon Fire</li>
-            <li>Celulares e Tablets Android</li>
-            <li>Iphone e iPad</li>
-          </ul>
-        </li>
-      </ul>
-
-    </section>
-
-    <section class="faq">
-      <h2 class="title">Perguntas frequentes</h2>
-      <ul class="faq__questions">
-        <li class="faq__questions__item">
-          <div class="faq__questions__item__question" data-faq-question>
-            O que está incluído no Disney+?
-          </div>
-          <div class="faq__questions__item__answer text--big">
-            <h3>Benefícios de assinar o Disney+:</h3>
-            <ul>
-              <li class="maker"> Estreias de filmes, séries originais e
-                clássicos da Disney,
-                Pixar, Marvel, Star Wars, National Geographic e Hulu.</li>
-              <li class="maker">
-                Os torneios mais importantes do mundo e programas da ESPN ao
-                vivo.
-              </li>
-              <li class="maker">
-                Até quatro telas ao mesmo tempo com o Disney+ Premium, e até
-                duas com o Disney+ Padrão.
-              </li>
-              <li class="maker">
-                Downloads, criação de perfis e controle parental para
-                personalizar a experiência por idade, de acordo com o seu plano.
-              </li>
-            </ul>
-          </div>
-        </li>
-        <li class="faq__questions__item">
-          <div class="faq__questions__item__question" data-faq-question>
-            Quais formas de pagamento posso utilizar?
-          </div>
-          <div class="faq__questions__item__answer text--big">
-            Você pode pagar com cartão de crédito, débito ou Mercado Pago, ou
-            por meio de empresas parceiras, como Mercado Livre e provedores
-            locais de TV, telefone e internet.
-          </div>
-        </li>
-        <li class="faq__questions__item">
-          <div class="faq__questions__item__question" data-faq-question>
-            Onde posso assistir ao Disney+?
-          </div>
-          <div class="faq__questions__item__answer text--big">
-            O aplicativo do Disney+ está disponível em dispositivos móveis,
-            navegadores, videogames, decodificadores e smart TVs. Confira a
-            lista completa de dispositivos compatíveis na Central de Ajuda.
-          </div>
-        </li>
-      </ul>
-    </section>
-
-    <footer class="footer">
-      <div class="footer__container">
-        <img class="footer__logo" src="./dist/images/disneyplus.svg"
-          alt="Disney+">
-        <ul class="footer__links">
-          <li class="footer__links__item">
-            <div class="language-selector">
-              <img src="./dist/images/icones/globe.svg" alt="Globo">
-              <select>
-                <option>English</option>
-                <option selected>Português</option>
-              </select>
-            </div>
-          </li>
-          <li class="footer__links__item">
-            <a href="#" class="text--small">Termos de uso</a>
-          </li>
-          <li class="footer__links__item">
-            <a href="#" class="text--small">Política de privacidade</a>
-          </li>
-          <li class="footer__links__item">
-            <a href="#" class="text--small">Avisos legais</a>
-          </li>
-          <li class="footer__links__item">
-            <a href="#" class="text--small">Centro de ajuda</a>
-          </li>
-          <li class="footer__links__item">
-            <a href="#" class="text--small">Sobre nós</a>
-          </li>
-        </ul>
-        <p class="text--small">
-          © 2026 Disney e suas empresas afiliadas. Todos os
-          direitos reservados.
-        </p>
-        <p class="text--small">
-          Para usar o Disney+, é necessário ser assinante e ter mais de 18 anos
-          de idade. Conteúdo sujeito a disponibilidade.
-          O serviço Disney+ é comercializado por The Walt Disney Company
-          (Brasil) Ltda., World Trade Center, Av. Das Nações Unidas, 12.551,
-          12.555, 12.559, Piso 10, São Paulo/SP – CEP 04578-903, Brasil e CNPJ/M
-          73.042.962/0004-20</p>
-      </div>
-
-    </footer>
-
-    <script src="./dist/js/main.js"></script>
   </body>
 </html>

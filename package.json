@@ -21,6 +21,7 @@
   },
   "homepage": "https://github.com/DennerSA/clone_disneyplus#readme",
   "devDependencies": {
+    "browser-sync": "^3.0.4",
     "gulp": "^4.0.2",
     "gulp-imagemin": "^7.1.0",
     "gulp-sass": "^6.0.1",
