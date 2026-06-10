@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
     header.classList.remove('header--is-hidden');
   }
 
-  // Seção de atrações, programação das abas
+  // Secao de atracoes, programacao das abas
   for (let i = 0; i < buttons.length; i++) {
     buttons[i].addEventListener('click', function (botao) {
       const abaAlvo = botao.currentTarget.dataset.tabButton;
@@ -37,7 +37,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Seção FAQ, accordion 
+  // Secao FAQ, accordion 
   for (let i = 0; i < questions.length; i++) {
     questions[i].addEventListener('click', abrirOuFecharResposta);
   }

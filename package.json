@@ -10,16 +10,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DennerSA/clone_disneyplus.git"
+    "url": "git+https://github.com/DennerSA/solo-leveling-landing-page.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/DennerSA/clone_disneyplus/issues"
+    "url": "https://github.com/DennerSA/solo-leveling-landing-page/issues"
   },
-  "homepage": "https://github.com/DennerSA/clone_disneyplus#readme",
+  "homepage": "https://github.com/DennerSA/solo-leveling-landing-page#readme",
   "devDependencies": {
     "browser-sync": "^3.0.4",
     "gulp": "^4.0.2",
